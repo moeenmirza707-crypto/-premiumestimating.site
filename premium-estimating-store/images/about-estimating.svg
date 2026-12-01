@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Architectural blueprint and building concept</title><desc id="desc">Technical line drawing of a modern building with drafting measurements.</desc>
+  <rect width="1000" height="620" fill="#e8ecec"/><path fill="#f8f8f4" d="M35 32h930v556H35z"/><path fill="#213b58" d="M72 85h856v448H72z"/>
+  <g fill="none" stroke="#90b0c1" stroke-width="2" opacity=".9"><path d="M115 470V244l170-107 171 107v226z"/><path d="M285 470V244m171 226V244m-341 89h341m-341 68h341"/><path d="M115 244h341l-171-107z"/><path d="M510 470V189l156-99 154 99v281z"/><path d="M666 470V189m154 281V189m-310 93h310m-310 92h310"/><path d="M510 189h310L666 90z"/><path d="M548 229h37v44h-37zm73 0h37v44h-37zm73 0h37v44h-37zm73 0h37v44h-37zM154 359h50v111h-50zm74 0h50v111h-50zm74 0h50v111h-50zm74 0h50v111h-50z"/></g>
+  <g stroke="#d8a16c" stroke-width="2" fill="none"><path d="M105 505h375M105 514h375M494 470h350M494 480h350"/><path d="M100 505v-18m385 18v-18m4-17v-18m360 18v-18"/></g><g fill="#d8a16c" font-family="sans-serif" font-size="12"><text x="260" y="530">BUILDING ELEVATION / 01</text><text x="615" y="505">SECTION / A–A</text><text x="76" y="73">PROJECT DRAWING — CONCEPTUAL</text></g>
+</svg>

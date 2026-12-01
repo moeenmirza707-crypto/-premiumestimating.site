@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Construction site at dusk</title><desc id="desc">Illustrated city construction site with a tower crane and building frame.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#273e5a"/><stop offset="1" stop-color="#b17250"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#9caeb7"/><stop offset="1" stop-color="#263b54"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/><circle cx="1290" cy="175" r="76" fill="#e2a36f" opacity=".8"/>
+  <path fill="#213047" d="M0 580h185V405h180v495H0zm1230 0h370v320h-370z"/><path fill="url(#glass)" d="M265 365h310v535H265z"/><path fill="#b9c3c4" d="M290 400h24v500h-24zm72 0h24v500h-24zm72 0h24v500h-24zm72 0h24v500h-24z"/><path stroke="#d4d7d2" stroke-width="8" d="M265 475h310m-310 94h310m-310 94h310m-310 94h310"/>
+  <path fill="#31465e" d="M580 470h370v430H580z"/><path stroke="#8999a2" stroke-width="8" d="M615 505v395m85-395v395m85-395v395m85-395v395M580 590h370m-370 95h370m-370 95h370"/>
+  <path fill="#152538" d="M965 545h260v355H965z"/><path stroke="#788995" stroke-width="8" d="M1000 575v325m75-325v325m75-325v325m75-325v325M965 655h260m-260 92h260m-260 92h260"/>
+  <path stroke="#d1a26d" stroke-width="14" d="M915 215v310m-430 0h805m-375-55 230 55m-230-55-180 55"/><path stroke="#d1a26d" stroke-width="6" d="M915 215 485 530m430-315 170 210m-215-210 220 0"/><path fill="#16283c" d="M0 860h1600v40H0z"/>
+  <g fill="#f3a65f"><path d="M330 513h18v38h-18zm72 0h18v38h-18zm72 0h18v38h-18zm72 0h18v38h-18zM630 620h18v38h-18zm85 0h18v38h-18zm85 0h18v38h-18zm85 0h18v38h-18zM1015 686h17v35h-17zm75 0h17v35h-17zm75 0h17v35h-17zm75 0h17v35h-17z"/></g>
+</svg>
